@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-30T08:31:33",
-  "flow": 0.02,
+  "timestamp": "2026-11-30T08:32:49",
+  "flow": 0.0,
   "temperatures": {
     "A": 294.762,
     "B": 295.03,
-    "C": 294.961,
+    "C": 294.96,
     "D": 294.721,
     "D1": 294.721,
-    "D2": 295.325,
+    "D2": 295.326,
     "D3": 295.13,
     "D4": 0.0,
     "D5": 0.0
@@ -26,5 +26,5 @@
       "INPUT": "B"
     }
   },
-  "last_error": ""
+  "last_error": "github_sync_failed: Invalid request.\n\n\"sha\" wasn't supplied.: 422 {\"message\": \"Invalid request.\\n\\n\\\"sha\\\" wasn't supplied.\", \"documentation_url\": \"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\", \"status\": \"422\"}"
 }
