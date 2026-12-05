@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-04T21:19:26",
-  "unix_time": 1796437166.771127,
+  "timestamp": "2026-12-04T21:20:42",
+  "unix_time": 1796437242.851874,
   "flow": 0.0,
   "temperatures": {
     "A": 294.594,
     "B": 294.822,
-    "C": 294.769,
+    "C": 294.772,
     "D": 294.544,
     "D1": 294.544,
     "D2": 295.193,
@@ -31,7 +31,7 @@
     "flow": 0.004,
     "setpoint": 5.0,
     "pressure_psia": 53.76,
-    "temperature_c": 33.88,
+    "temperature_c": 33.87,
     "volumetric_flow_lpm": 0.001,
     "gas": "He"
   }
