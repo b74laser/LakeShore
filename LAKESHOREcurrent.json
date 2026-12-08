@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-08T08:14:35",
-  "unix_time": 1796735675.640144,
+  "timestamp": "2026-12-08T08:15:50",
+  "unix_time": 1796735750.123738,
   "flow": 0.0,
   "temperatures": {
     "A": 294.586,
     "B": 294.809,
-    "C": 294.852,
+    "C": 294.873,
     "D": 294.632,
     "D1": 294.632,
     "D2": 295.01,
@@ -28,11 +28,11 @@
     }
   },
   "alicat_a": {
-    "flow": 0.004,
+    "flow": 0.005,
     "setpoint": 5.0,
     "pressure_psia": 52.22,
     "temperature_c": 33.96,
-    "volumetric_flow_lpm": 0.001,
+    "volumetric_flow_lpm": 0.002,
     "gas": "He"
   }
 }
