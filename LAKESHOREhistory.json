@@ -2670022,5 +2670022,64 @@
       5.0,
       5.0
     ]
+  },
+  "2026-12-09": {
+    "TIME": [
+      0.0058
+    ],
+    "FLOW": [
+      0.0
+    ],
+    "TEMPERATURE A": [
+      294.611
+    ],
+    "TEMPERATURE B": [
+      294.807
+    ],
+    "TEMPERATURE C": [
+      294.96
+    ],
+    "TEMPERATURE D": [
+      294.648
+    ],
+    "TEMPERATURE D1": [
+      294.648
+    ],
+    "TEMPERATURE D2": [
+      295.022
+    ],
+    "TEMPERATURE D3": [
+      294.838
+    ],
+    "TEMPERATURE D4": [
+      0.0
+    ],
+    "TEMPERATURE D5": [
+      0.0
+    ],
+    "HEATER A SETPOINT": [
+      311.0
+    ],
+    "HEATER A RANGE": [
+      0
+    ],
+    "HEATER A PERCENT": [
+      0.0
+    ],
+    "HEATER B SETPOINT": [
+      300.0
+    ],
+    "HEATER B RANGE": [
+      0
+    ],
+    "HEATER B PERCENT": [
+      0.0
+    ],
+    "FLOW A": [
+      0.004
+    ],
+    "FLOW A SETPOINT": [
+      5.0
+    ]
   }
 }
