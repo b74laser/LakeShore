@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-15T14:25:31",
-  "flow": 1.17,
+  "timestamp": "2026-12-15T14:26:47",
+  "flow": 0.8,
   "temperatures": {
-    "A": 131.24,
+    "A": 141.772,
     "B": 294.782,
-    "C": 11.2112,
-    "D": 30.7976,
-    "D1": 30.7973,
-    "D2": 4.2422,
-    "D3": 27.92,
+    "C": 7.7671,
+    "D": 30.8198,
+    "D1": 30.8198,
+    "D2": 4.2588,
+    "D3": 27.9489,
     "D4": 0.0,
     "D5": 0.0
   },
@@ -16,7 +16,7 @@
     "A": {
       "SETPOINT": 140.0,
       "RANGE": 2,
-      "PERCENT": 100.0,
+      "PERCENT": 80.2,
       "INPUT": "A"
     },
     "B": {
@@ -26,5 +26,5 @@
       "INPUT": "B"
     }
   },
-  "last_error": "flow_a_setpoint_not_confirmed: wanted 1.7, Alicat reports None"
+  "last_error": "github_sync_failed: Invalid request.\n\n\"sha\" wasn't supplied.: 422 {\"message\": \"Invalid request.\\n\\n\\\"sha\\\" wasn't supplied.\", \"documentation_url\": \"https://docs.github.com/rest/repos/contents#create-or-update-file-contents\", \"status\": \"422\"}"
 }
