@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-17T06:32:20",
-  "flow": 1.82,
+  "timestamp": "2026-12-17T06:33:35",
+  "flow": 1.33,
   "temperatures": {
-    "A": 170.009,
-    "B": 294.747,
-    "C": 7.5965,
-    "D": 36.1592,
-    "D1": 36.1592,
-    "D2": 5.2744,
-    "D3": 28.7602,
+    "A": 170.01,
+    "B": 294.748,
+    "C": 10.7462,
+    "D": 36.164,
+    "D1": 36.164,
+    "D2": 5.2719,
+    "D3": 28.7661,
     "D4": 0.0,
     "D5": 0.0
   },
@@ -16,7 +16,7 @@
     "A": {
       "SETPOINT": 170.0,
       "RANGE": 2,
-      "PERCENT": 56.8,
+      "PERCENT": 56.7,
       "INPUT": "A"
     },
     "B": {
@@ -26,5 +26,5 @@
       "INPUT": "B"
     }
   },
-  "last_error": "flow_a_setpoint_not_confirmed: wanted 1.9, Alicat reports None"
+  "last_error": "flow_a_setpoint_not_confirmed: wanted 2.0, Alicat reports None"
 }
