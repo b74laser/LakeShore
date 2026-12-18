@@ -2863957,60 +2863957,79 @@
   },
   "2026-12-18": {
     "TIME": [
-      0.0153
+      0.0153,
+      0.0361
     ],
     "FLOW": [
-      1.92
+      1.92,
+      2.5
     ],
     "TEMPERATURE A": [
+      160.004,
       160.004
     ],
     "TEMPERATURE B": [
+      294.711,
       294.711
     ],
     "TEMPERATURE C": [
-      7.9942
+      7.9942,
+      8.6907
     ],
     "TEMPERATURE D": [
-      36.6523
+      36.6523,
+      36.6534
     ],
     "TEMPERATURE D1": [
-      36.652
+      36.652,
+      36.656
     ],
     "TEMPERATURE D2": [
-      5.3247
+      5.3247,
+      5.3257
     ],
     "TEMPERATURE D3": [
-      28.8141
+      28.8141,
+      28.8187
     ],
     "TEMPERATURE D4": [
+      0.0,
       0.0
     ],
     "TEMPERATURE D5": [
+      0.0,
       0.0
     ],
     "HEATER A SETPOINT": [
+      160.0,
       160.0
     ],
     "HEATER A RANGE": [
+      2,
       2
     ],
     "HEATER A PERCENT": [
+      41.7,
       41.7
     ],
     "HEATER B SETPOINT": [
+      300.0,
       300.0
     ],
     "HEATER B RANGE": [
+      0,
       0
     ],
     "HEATER B PERCENT": [
+      0.0,
       0.0
     ],
     "FLOW A": [
+      null,
       null
     ],
     "FLOW A SETPOINT": [
+      null,
       null
     ]
   }
