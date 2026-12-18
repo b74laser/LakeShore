@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-12-18T03:04:28",
-  "flow": 1.31,
+  "timestamp": "2026-12-18T03:05:42",
+  "flow": 1.33,
   "temperatures": {
     "A": 180.001,
     "B": 294.704,
-    "C": 8.9389,
-    "D": 36.9858,
-    "D1": 36.9858,
-    "D2": 5.3666,
-    "D3": 28.9773,
+    "C": 26.8594,
+    "D": 36.9776,
+    "D1": 36.9776,
+    "D2": 5.3663,
+    "D3": 28.9953,
     "D4": 0.0,
     "D5": 0.0
   },
   "heater": {
     "A": {
-      "SETPOINT": 180.0,
+      "SETPOINT": 180.033,
       "RANGE": 2,
-      "PERCENT": 62.4,
+      "PERCENT": 62.3,
       "INPUT": "A"
     },
     "B": {
@@ -26,5 +26,5 @@
       "INPUT": "B"
     }
   },
-  "last_error": "flow_a_setpoint_not_confirmed: wanted 2.0, Alicat reports None"
+  "last_error": "flow_a_setpoint_not_confirmed: wanted 2.2, Alicat reports None"
 }
