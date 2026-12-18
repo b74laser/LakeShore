@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-17T23:19:18",
-  "flow": 1.88,
+  "timestamp": "2026-12-17T23:20:33",
+  "flow": 2.15,
   "temperatures": {
-    "A": 150.004,
-    "B": 294.744,
-    "C": 9.0853,
-    "D": 36.53,
-    "D1": 36.53,
-    "D2": 5.2997,
-    "D3": 28.7177,
+    "A": 150.003,
+    "B": 294.743,
+    "C": 9.6258,
+    "D": 36.5301,
+    "D1": 36.5301,
+    "D2": 5.2988,
+    "D3": 28.719,
     "D4": 0.0,
     "D5": 0.0
   },
@@ -26,5 +26,5 @@
       "INPUT": "B"
     }
   },
-  "last_error": "flow_a_setpoint_not_confirmed: wanted 1.7, Alicat reports None"
+  "last_error": "flow_a_setpoint_not_confirmed: wanted 1.8, Alicat reports None"
 }
